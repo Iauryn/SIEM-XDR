@@ -18,6 +18,7 @@ flowchart LR
         PVE[Proxmox VE Hypervisor<br/>Wazuh Agent]
         LXC[Docker Container Host<br/>Wazuh Agent]
         WEB[OWASP Juice Shop Sandbox<br/>App & Access Logs]
+        TPOT[T-Pot Honeypot<br/>Deception & Attack Logs]
     end
 
     subgraph SIEM ["Isolated Security Plane"]
@@ -29,8 +30,10 @@ flowchart LR
     PVE -->|Encrypted Telemetry| MGR
     LXC -->|Encrypted Telemetry| MGR
     WEB -->|Container & HTTP Logs| LXC
+    TPOT -->|Unidirectional Log Forwarding| MGR
     MGR --> IDX
     IDX --> DASH
+
 ```
 
 ---
