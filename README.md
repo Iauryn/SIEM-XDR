@@ -1,3 +1,5 @@
+Lauryn's SIEM & XDR | Project status: **BETA** 
+
 # Wazuh SIEM & XDR: Centralized Threat Detection & Endpoint Monitoring
 
 ## Project Overview
