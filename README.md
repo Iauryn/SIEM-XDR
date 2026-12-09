@@ -2,6 +2,9 @@ Lauryn's SIEM & XDR | Project status: **BETA**
 
 # Wazuh SIEM & XDR: Centralized Threat Detection & Endpoint Monitoring
 
+
+![Test](https://github.com/Iauryn/SIEM-XDR/blob/main/Wazuh-Dashboard.png)
+
 ## Project Overview
 This project documents the deployment, configuration, and operational tuning of a centralized **Security Information and Event Management (SIEM)** and **Extended Detection and Response (XDR)** platform using **Wazuh**. Hosted within an isolated security management VLAN on a bare-metal Proxmox VE hypervisor, the platform ingests, correlates, and analyzes security telemetry across hypervisor nodes, Linux containers, and web application sandboxes.
 
