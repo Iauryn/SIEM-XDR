@@ -70,6 +70,6 @@ Tested and validated automated Active Response workflows to mitigate brute-force
 
 ## Future Roadmap
 * **Threat Intelligence Enrichment:** Integrate external Indicators of Compromise (IoC) feeds and VirusTotal API lookups for automated hash reputation checks on newly created files.
-* **Honeypot Log Correlation:** Ingest attack telemetry from the isolated **T-Pot Honeypot** into Wazuh to correlate external reconnaissance trends with internal detection rules.
+* ~~**Honeypot Log Correlation:** Ingest attack telemetry from the isolated **T-Pot Honeypot** into Wazuh to correlate external reconnaissance trends with internal detection rules.~~
 * **SOAR Integration:** Configure webhook alerts to forward critical severity events (Level 12+) to an automated incident notification channel.
 
